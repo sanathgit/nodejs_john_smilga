@@ -1,0 +1,45 @@
+***************** Lesson 1 - Intro *****************
+Difference between browser JS and node JS
+1) DOM                  No DOM
+2) Window               No Window
+3) Interactive App      Server side apps
+4) No file system       File system
+5) Fragmentation        Version
+6) ES6 Modules          Modules, CommonJS (by default)
+
+REPL (Read evaluate print loop) CLI
+
+***************** Lesson 2 - Global *****************
+GLOBALS - NO WINDOW
+__dirname   - path to current directory
+__filename  - file name
+require     - function to use modules (commonJS)
+modules     - info about current module file
+process     - info about the environment
+
+***************** Lesson 3 - Modules *****************
+CommonJS, every file is module (by Default)
+Modules - Encapsulated code (only share minimum)
+File numbers from 4-7
+
+************* Lesson 4 - Built-in modules ************
+os, path, fs, HTTP
+
+******************* Lesson 5 - NPM *******************
+npm - global command comes with node
+npm --version
+
+local dependency - use it only in this project
+npm i <packagename>
+
+global dependency - use it in any project
+npm install -g <packagename>
+
+Before you run the npm create the package.json
+npm init -> step by step
+npm init -y accept all default
+
+
+
+
+
